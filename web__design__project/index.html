@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRAVELMATE</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+
+
+
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo" onclick="window.location.href='index.html'">
+            <i class="fa-solid fa-map-location-dot" style="color: #0e1f3a;"></i>
+            TRAVELMATE
+        </div>
+
+        <div class="hamburger">
+            <a href="#" class="icon__link"><i class="fa fa-bars"></i></a>
+        </div>
+
+        <div class="nav__links">
+
+            <a href="#home">Home</a>
+            <a href="#places">Places</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </header>
+
+    <!-- ----------------------PHOTO SLIDER------------------------- -->
+
+    <div class="slider">
+        <figure></figure>
+        <figure></figure>
+        <figure></figure>
+        <figure></figure>
+        <figure></figure>
+
+        <div class="slider__content">
+            <h1>Discover The World With <span>TRAVELMATE</span>
+            </h1>
+            <p>Your trusted travel companion for unforgettable journeys.</p>
+        </div>
+    </div>
+    <main class="hero" id="home">
+
+        <div class="hero__content">
+            <h1>Experience <span>the Best Travel Service</span></h1>
+            <p>With expert guides, flexible schedules, and attentive support, TRAVELMATE delivers a travel experience
+                you
+                can rely on.</p>
+            <div class="cta__container">
+                <button class="cta__button">
+                    <i class="fas fa-calendar-alt"></i>
+                    Schedule Your Journey
+                </button>
+                <button class="cta__button secondary">Explore More</button>
+            </div>
+        </div>
+        <div class="scroll__indicator">
+            <a href="#contact"><i class="fa-solid fa-chevron-down fa-2x"></i></a>
+        </div>
+
+    </main>
+
+    <!---------------------- why choose -------------------------->
+
+    <section class="why__choose" id="about">
+
+        <div class="section__header">
+            <h2 class="section__title">Why Choose TRAVELMATE</h2>
+            <p class="section__subtitle">Commitment to excellence in every detail</p>
+        </div>
+        <div class="benefits__grid">
+            <div class="benefit__card">
+                <div class="benefit__icon">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <h3>Certified Guides</h3>
+                <p>Every tour is led by knowledgeable, licensed local guides.</p>
+            </div>
+            <div class="benefit__card">
+                <div class="benefit__icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <h3>Flexible Schedules</h3>
+                <p>Choose dates and itineraries that fit your lifestyle.</p>
+            </div>
+            <div class="benefit__card">
+                <div class="benefit__icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Safe & Reliable</h3>
+                <p>Travel with peace of mind using our trusted transport and services.</p>
+            </div>
+
+            <div class="benefit__card">
+                <div class="benefit__icon">
+                    <i class="fas fa-map-marked-alt"></i>
+                </div>
+                <h3>Great Memory</h3>
+                <p>Create unforgettable adventures tailored to your interests.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!----------------------------- destination -------------------------->
+    <h2 class="section__title" id="places">Popular Places</h2>
+    <section class="destination swiper" id="destination">
+
+        <div class="swiper-wrapper">
+            <div class="swiper-slide zoom__overlay">
+                <img src="images/place1.jpg" alt="photo">
+                <div class="overlay">
+                    <h1>Ngwe Saung</h1>
+                    <h3>Serene white sandy beach.</h3>
+                </div>
+            </div>
+
+            <div class="swiper-slide zoom__overlay">
+                <img src="images/place2.jpg" alt="photo">
+                <div class="overlay">
+                    <h1>Kachin State</h1>
+                    <h3>Mountains, rivers, and rich culture.</h3>
+                </div>
+            </div>
+
+            <div class="swiper-slide zoom__overlay">
+                <img src="images/place3.jpg" alt="photo">
+                <div class="overlay">
+                    <h1>Kyitehtiyo Pagoda</h1>
+                    <h3>Golden rock pilgrimage site.</h3>
+                </div>
+            </div>
+
+            <div class="swiper-slide zoom__overlay">
+                <img src="images/place4.jpg" alt="photo">
+                <div class="overlay">
+                    <h1>Bagan</h1>
+                    <h3>Ancient temples and pagodas.</h3>
+                </div>
+            </div>
+
+            <div class="swiper-slide zoom__overlay">
+                <img src="images/place5.jpg" alt="photo">
+                <div class="overlay">
+                    <h1>Pyin Oo Lwin</h1>
+                    <h3>Colonial town with gardens.</h3>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="swiper-pagination"></div>
+
+
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+    </section>
+
+
+    <!-- testimonials section -->
+
+    <section class="testimonials" id="testimonials">
+        <div class="section__header">
+            <h2 class="section__title">Client Testimonials</h2>
+            <p class="section__subtitle">What our customers say about us</p>
+        </div>
+
+        <div class="testimonials__grid">
+            <div class="testimonial__card">
+                <div class="client__info">
+                    <img src="images/pf1.jpg">
+                    <div class="client__details">
+                        <h4>Michael Chen</h4>
+                        <p>CEO, Tech Innovation</p>
+                    </div>
+                </div>
+
+                <p class="testimonial__text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nihil maxime
+                    cupiditate repudiandae ut assumenda odio!</p>
+                <div class="rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+            </div>
+
+            <div class="testimonial__card">
+                <div class="client__info">
+                    <img src="images/pf2.jpg" alt="profile picture">
+                    <div class="client__details">
+                        <h4>Sarah Johnson</h4>
+                        <p>Marketing Director</p>
+                    </div>
+                </div>
+
+                <p class="testimonial__text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nihil maxime
+                    cupiditate repudiandae ut assumenda odio!</p>
+                <div class="rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+            </div>
+
+            <div class="testimonial__card">
+                <div class="client__info">
+                    <img src="images/pf3.jpg" alt="profile picture">
+                    <div class="client__details">
+                        <h4>May Htet</h4>
+                        <p>Cultural Researcher</p>
+                    </div>
+                </div>
+
+                <p class="testimonial__text">Kyaiktiyo’s Golden Rock amazed me. The spiritual atmosphere and stunning
+                    views made the pilgrimage truly memorable!</p>
+                <div class="rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+            </div>
+
+            <div class="testimonial__card">
+                <div class="client__info">
+                    <img src="images/pf4.jpg" alt="profile picture">
+                    <div class="client__details">
+                        <h4>Aung Min</h4>
+                        <p>Travel Blogger</p>
+                    </div>
+                </div>
+
+                <p class="testimonial__text">Ngwe Saung exceeded my expectations. Beautiful beaches, friendly locals,
+                    and unforgettable sunsets made my trip perfect!</p>
+                <div class="rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --------------footer ------------------------->
+
+    <footer class="footer" id="contact">
+        <div class="footer__content">
+            <div class="footer__section">
+                <h3>About TRAVELMATE</h3>
+                <p>📍 Location: 123 Sunset Boulevard, Yangon, 11401
+                </p>
+                <p>📞 Phone: +95 9 123 456 789</p>
+                <p>✉️ mjaungaung@gmail.com</p>
+            </div>
+
+            <div class="footer__section">
+                <h3>Quit Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#places">Places</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__section">
+                <h3>Others</h3>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Privacy&Policy</a></li>
+                    <li><a href="#">Terms&Condition</a></li>
+                    <li><a href="#">Support Team</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__section active">
+                <h3>Follow Us</h3>
+                <div class="icon__box">
+                    <div class="icon__container facebook">
+                        <a href="#" class="icon__link" aria-label="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <label class="label">Facebook</label>
+                    </div>
+
+                    <div class="icon__container instagram">
+                        <a href="#" class="icon__link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <label class="label">Instagram</label>
+                    </div>
+
+                    <div class="icon__container twitter">
+                        <a href="#" class="icon__link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <label class="label">Twitter</label>
+                    </div>
+
+                    <div class="icon__container youtube">
+                        <a href="#" class="icon__link" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <label class="label">YouTube</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <p>© 2025 TRAVELMATE Co., Ltd. All rights reserved.. All rights reserved.</p>
+            <p>© 2025 TRAVELMATE. Designed with ❤️ in Myanmar.
+            </p>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+    <script>
+        var swiper = new Swiper(".destination", {
+            slidesPerView: 3,
+            spaceBetween: 20,
+            loop: true,
+            pagination: { el: ".swiper-pagination", clickable: true },
+            navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+        });
+    </script>
+</body>
+
+</html>
